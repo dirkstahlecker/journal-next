@@ -1,3 +1,5 @@
+#TODO: this should dedup
+
 def main():
   copiedFromSheet = '''
 aaron
@@ -34,6 +36,7 @@ amber
 amelia
 amin
 amit
+amruth
 amy
 ana
 anastasia
@@ -121,9 +124,12 @@ cait
 caitlin
 caleb
 cali
+callum
 cameron
+camilla
 camille
 cara
+caraline
 carl
 carla
 carlee
@@ -148,6 +154,7 @@ charles
 charlie
 charlot
 chase
+chelsea
 chennah
 cher
 cheryl
@@ -185,7 +192,6 @@ crisantha
 cristhian
 curtis
 dad
-dad
 dakota
 dakotah
 dalia
@@ -208,11 +214,13 @@ denise
 denny
 derek
 despina
+diana
 dillon
 dina
 dion
 dirk
 dj
+dom
 donald
 doug
 dournashkin
@@ -301,6 +309,7 @@ gregg
 greta
 gus
 gwen
+gwenda
 gwyn
 hailey
 hal
@@ -321,6 +330,7 @@ hemantha
 henderson
 holly
 horkley
+howard
 howell
 hp
 hubert
@@ -367,6 +377,7 @@ jay
 jaya
 jayd
 jaz
+jazzar
 jed
 jeff
 jenilyn
@@ -398,6 +409,7 @@ jonathan
 jordan
 jorge
 joseff
+joseph
 josh
 joy
 joyce
@@ -409,6 +421,8 @@ julia
 julian
 juliana
 julianna
+julie
+juliet
 june
 junior
 justin
@@ -418,6 +432,7 @@ kade
 kai
 kailyn
 kalen
+kalle
 kalman
 kam
 karla
@@ -435,6 +450,7 @@ kaytlyn
 keith
 kelly
 kelsey
+ken
 kendra
 keshav
 keshiv
@@ -450,6 +466,7 @@ kolter
 kolton
 kort
 kory
+kourtney
 krista
 kristen
 kristin
@@ -476,6 +493,7 @@ lee
 leigh-anna
 lena
 leo
+lev
 lexi
 lexie
 li
@@ -572,6 +590,7 @@ monique
 morgan
 mun-ngha
 nadia
+nam
 nancy
 natalie
 natasha
@@ -600,6 +619,7 @@ odin
 olivia
 omar
 opal
+orianna
 orlando
 ostin
 owen
@@ -634,7 +654,6 @@ priscilla
 priya
 quantum
 quin
-quin
 quinn
 quint
 rachael
@@ -655,7 +674,7 @@ ria
 rich
 richard
 rick
-Riley
+riley
 rin
 rishad
 riya
@@ -676,6 +695,7 @@ russell
 ruth
 ruvim
 ryan
+ryder
 sabina
 sabrina
 sade
@@ -720,9 +740,9 @@ sludds
 soo jin
 sophia
 sophie
-sophie
 sorell
 spencer
+stacy
 stan
 stanley
 stefan
@@ -745,6 +765,7 @@ sydney
 tadd
 taibo
 taisia
+tal
 tally
 talon
 tamanna
@@ -752,6 +773,7 @@ tamiko
 tamra
 tanner
 tanya
+tara
 tariq
 taryn
 taylor
@@ -786,6 +808,7 @@ val
 vani
 varun
 veena
+venicio
 veronica
 vick
 vicki
